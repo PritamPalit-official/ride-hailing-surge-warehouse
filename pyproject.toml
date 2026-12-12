@@ -1,0 +1,9 @@
+[project]
+name = "ride-hailing-surge-warehouse"
+version = "1.0.0"
+description = "Ride-Hailing Marketplace Supply-Demand & Surge Elasticity Warehouse"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

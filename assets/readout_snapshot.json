@@ -1,0 +1,171 @@
+{
+  "data_source": "simulated:100000_seed_42",
+  "warehouse_kpis": {
+    "total_trips": 100000,
+    "active_drivers": 1250,
+    "active_days": 15,
+    "gross_booking_revenue_usd": 4711503.98,
+    "total_tips_usd": 347079.34,
+    "avg_trip_distance_miles": 6.04,
+    "avg_trip_duration_min": 28.25,
+    "p50_trip_duration_min": 20.9,
+    "p90_trip_duration_min": 58.43,
+    "avg_surge_multiplier": 1.28,
+    "max_surge_multiplier": 2.45,
+    "avg_fare_per_mile": 7.71
+  },
+  "rain_rush_inflation": {
+    "heavy_rain_rush_avg_surge": 2.01,
+    "clear_offpeak_avg_surge": 1.13,
+    "heavy_rain_rush_p90_min": 102.15,
+    "clear_offpeak_p90_min": 53.02,
+    "heavy_rain_rush_p90_inflation_vs_clear_offpeak_pct": 92.66
+  },
+  "deadhead_summary": {
+    "valid_transitions": 75768,
+    "avg_deadhead_idle_min": 12.29,
+    "median_deadhead_idle_min": 10.15,
+    "p90_deadhead_idle_min": 23.57,
+    "overall_driver_utilization_pct": 67.09
+  },
+  "payment_channels": [
+    {
+      "payment_channel": "Card/UPI",
+      "trips": 76029,
+      "share_pct": 76.03,
+      "tip_conversion_rate_pct": 75.66,
+      "avg_tip_usd": 4.53,
+      "avg_tip_pct": 11.19
+    },
+    {
+      "payment_channel": "Cash",
+      "trips": 23971,
+      "share_pct": 23.97,
+      "tip_conversion_rate_pct": 3.1,
+      "avg_tip_usd": 0.1,
+      "avg_tip_pct": 0.25
+    }
+  ],
+  "card_tip_elasticity_by_surge": [
+    {
+      "surge_band": "1.0x - 1.19x (Base)",
+      "card_trips": 34071,
+      "avg_fare_per_mile": 5.99,
+      "tip_conversion_rate_pct": 83.13,
+      "avg_tip_pct": 14.19
+    },
+    {
+      "surge_band": "1.2x - 1.59x (Moderate)",
+      "card_trips": 31410,
+      "avg_fare_per_mile": 8.26,
+      "tip_conversion_rate_pct": 72.85,
+      "avg_tip_pct": 9.84
+    },
+    {
+      "surge_band": "1.6x+ (High Surge)",
+      "card_trips": 10548,
+      "avg_fare_per_mile": 11.66,
+      "tip_conversion_rate_pct": 59.88,
+      "avg_tip_pct": 5.52
+    }
+  ],
+  "airport_corridors": [
+    {
+      "corridor_name": "LGA Airport Corridor",
+      "trip_count": 9798,
+      "trip_share_pct": 9.8,
+      "avg_duration_min": 40.71,
+      "p50_duration_min": 39.33,
+      "p90_duration_min": 56.38,
+      "avg_deadhead_wait_min": 15.32,
+      "avg_distance_miles": 9.78,
+      "avg_surge_multiplier": 1.3,
+      "avg_total_amount": 73.25,
+      "avg_fare_per_mile": 6.22
+    },
+    {
+      "corridor_name": "Non-Airport City Baseline",
+      "trip_count": 73757,
+      "trip_share_pct": 73.76,
+      "avg_duration_min": 19.14,
+      "p50_duration_min": 16.68,
+      "p90_duration_min": 32.07,
+      "avg_deadhead_wait_min": 11.2,
+      "avg_distance_miles": 3.33,
+      "avg_surge_multiplier": 1.28,
+      "avg_total_amount": 29.38,
+      "avg_fare_per_mile": 8.3
+    },
+    {
+      "corridor_name": "JFK Airport Corridor",
+      "trip_count": 10717,
+      "trip_share_pct": 10.72,
+      "avg_duration_min": 63.21,
+      "p50_duration_min": 61.02,
+      "p90_duration_min": 85.93,
+      "avg_deadhead_wait_min": 15.47,
+      "avg_distance_miles": 16.43,
+      "avg_surge_multiplier": 1.31,
+      "avg_total_amount": 113.84,
+      "avg_fare_per_mile": 5.96
+    },
+    {
+      "corridor_name": "EWR Airport Corridor",
+      "trip_count": 5728,
+      "trip_share_pct": 5.73,
+      "avg_duration_min": 58.91,
+      "p50_duration_min": 56.87,
+      "p90_duration_min": 79.99,
+      "avg_deadhead_wait_min": 15.4,
+      "avg_distance_miles": 15.11,
+      "avg_surge_multiplier": 1.3,
+      "avg_total_amount": 105.93,
+      "avg_fare_per_mile": 6.0
+    }
+  ],
+  "deadhead_by_tier": [
+    {
+      "zone_tier": "Airport Hub",
+      "transitions": 10361,
+      "median_deadhead_idle_min": 16.66,
+      "p90_deadhead_idle_min": 35.24,
+      "driver_utilization_pct": 74.13
+    },
+    {
+      "zone_tier": "Residential",
+      "transitions": 16105,
+      "median_deadhead_idle_min": 13.17,
+      "p90_deadhead_idle_min": 27.21,
+      "driver_utilization_pct": 57.0
+    },
+    {
+      "zone_tier": "Tech Corridor",
+      "transitions": 19540,
+      "median_deadhead_idle_min": 10.69,
+      "p90_deadhead_idle_min": 22.43,
+      "driver_utilization_pct": 64.86
+    },
+    {
+      "zone_tier": "Midtown/CBD",
+      "transitions": 29762,
+      "median_deadhead_idle_min": 7.41,
+      "p90_deadhead_idle_min": 15.47,
+      "driver_utilization_pct": 71.57
+    }
+  ],
+  "exported_csv_rows": {
+    "dim_zones.csv": 16,
+    "dim_time_slots.csv": 48,
+    "fact_trips.csv": 100000,
+    "mart_surge_zone_hour_gaps.csv": 72,
+    "mart_driver_deadhead_windows.csv": 20,
+    "mart_tip_conversion_elasticity.csv": 22,
+    "mart_airport_corridor_bottlenecks.csv": 4
+  },
+  "charts": {
+    "surge_duration_inflation": "01_surge_duration_inflation.png",
+    "airport_corridor_bottlenecks": "02_airport_corridor_bottlenecks.png",
+    "driver_deadhead_windows": "03_driver_deadhead_windows.png",
+    "tip_conversion_elasticity": "04_tip_conversion_elasticity.png"
+  }
+}
