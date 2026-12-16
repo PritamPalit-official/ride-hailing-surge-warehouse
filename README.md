@@ -1,5 +1,7 @@
 # Ride-Hailing Marketplace Supply-Demand & Surge Elasticity Warehouse
 
+**Live Streamlit App:** [https://pritampalit-official-ride-hailing-surge-warehouse-app-1ov1pu.streamlit.app/](https://pritampalit-official-ride-hailing-surge-warehouse-app-1ov1pu.streamlit.app/)
+
 An end-to-end analytical data warehouse and marketplace intelligence suite modeling **dynamic surge pricing, weather/rush-hour trip-duration tail inflation, airport corridor bottlenecks (JFK / EWR / LGA), driver deadhead idle windows, and fare-per-mile tip elasticity**.
 
 > **Data Architecture Note**: [sql/bigquery_star_schema.sql](sql/bigquery_star_schema.sql) targets **`bigquery-public-data.new_york_taxi_trips`** (`tlc_yellow_trips_2022` and `taxi_zone_geom`) using BigQuery partitioning and clustering. For zero-cost, reproducible local execution and CI verification, the offline DuckDB mirror ([sql/duckdb_warehouse.sql](sql/duckdb_warehouse.sql) + `ridekit/`) automatically ingests any raw CSV placed in `data/raw/`, or deterministically simulates **100,000 sequential NYC/Bengaluru-style ride-hailing trips (`seed=42`)** when `data/raw/` is empty. All metrics below come directly from the verified 100,000-trip offline DuckDB mirror (`assets/readout_snapshot.json`).
